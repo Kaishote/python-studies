@@ -1,2 +1,2 @@
-# estudos-pyhton
+# estudos-python
 Repositório de estudos.
